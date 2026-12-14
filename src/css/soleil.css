@@ -1,0 +1,75 @@
+body {
+    text-align: center;
+    font-family: "Henny Penny", Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    background: url("../../assets/img/soleil.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    letter-spacing: 3px;
+}
+
+/********************* HEADER ***********************/
+
+header img {
+    filter: drop-shadow(1px 1px 1px greenyellow);
+}
+
+
+/********************* MAIN ***********************/
+
+main #enigme {
+    text-shadow: 1px 1px 1px black, 1px 1px 5px black, 1px 1px 10px greenyellow;
+    color: aqua;
+
+}
+
+main div {
+    position: relative;
+}
+
+main div input {
+    display: none;
+}
+
+main div label {
+    position: absolute;
+    width: 110px;
+    height: 120px;
+}
+
+main div .wholeBody {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+    right: 0;
+}
+
+main div input:checked ~ .indice {
+    border: 1px solid red;
+    border-radius: 100px;
+    border: 1px solid black;
+    background-color: white;
+    padding: 10px;
+}
+
+main div input:checked ~ a {
+    display: block;
+}
+
+main div input:checked ~ .wholeBody {
+    background: black;
+}
+
+a {
+    margin: 0 auto;
+    text-align: center;
+    display: none;
+    color: white;
+    width: 100px;
+    z-index: 2;
+    height: 200px;
+}

@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Henny Penny", Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 1px black, 1px 1px 5px black, 1px 1px 10px black;
+  color: white;
+  background: url("../../assets/img/index.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  cursor: default;
+}
+
+
+/******************** LIENS ********************** */
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/********************* HEADER ********************* */
+
+
+header div {
+    background: linear-gradient(90deg, rgb(0, 255, 187), blue, red);
+    border: 1px solid black;
+    border-radius: 30px;
+    box-shadow: 1px 1px 1px black, 1px 1px 5px black;
+    opacity: 0.9;
+}
+
+
+/********************* SECTION REPONSE ROUGE BLEU JAUNE********************* */
+
+
+.sectionReponse div {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid black;
+    box-shadow: 1px 1px 1px black, 1px 1px 5px black;
+    text-shadow: 1px 1px 1px black;
+    border-radius: 50px;
+    font-size: 1.8rem;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+
+.sectionReponse #rouge {
+    background-color: yellow;
+}
+
+.sectionReponse a:visited {
+    color: white;
+}
+
+.sectionReponse #rouge:hover a, .sectionReponse #rouge:hover a:visited {
+    background-color: red;
+    color: blue;
+}
+
+.sectionReponse #bleu {
+    background-color: red;
+}
+
+.sectionReponse #bleu:hover a, .sectionReponse #bleu:hover a:visited {
+    background-color: blue;
+    color: yellow;
+}
+
+.sectionReponse #jaune {
+    background-color: blue;
+}
+
+.sectionReponse #jaune:hover a, .sectionReponse #jaune:hover a:visited{
+    background-color: yellow;
+    color: red;
+}
+
+
+/********************* SECTION ENIGME  ********************* */
+
+
+.sectionEnigme {
+    margin-top: 30px;
+}
+
+.sectionEnigme #reponse {
+    width: 300px;
+    height: 40px;
+    overflow: hidden;
+    margin: 50px auto;
+    position: relative;
+    left: 35%;
+}
+
+.sectionEnigme #reponse:hover {
+    overflow:visible;
+}
+
+.sectionEnigme #reponse span {
+    color: red;
+    text-shadow: 1px 1px 1px black, 1px 1px 5px black;
+}
+
+
+.attentionDiv {
+    border: 5px solid blue;
+    background-color: red;
+    display: inline-block;
+    border-radius: 50px;
+    padding: 10px 30px; 
+
+}
+
+.attentionDiv p{
+    display: inline-block;
+}
+
+.attentionDiv img {
+    vertical-align: middle;
+    width: 50px;
+}
+
+/********************* INDICE  ********************* */
+
+.indice {
+    width: 100px;
+}
+

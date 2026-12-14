@@ -1,0 +1,14 @@
+body {
+    text-align: center;
+    font-family: "Henny Penny";
+    letter-spacing: 1px;
+    color: rgb(0, 255, 106);
+    background: url("../../assets/img/victoire.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-shadow: 1px 1px 1px black, 1px 1px 5px black, 3px 3px 10px rgb(0, 255, 106), -3px -3px 10px rgb(136, 255, 0);
+}
+
+img {
+    filter: drop-shadow(1px 1px 1px blue);
+}

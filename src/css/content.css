@@ -1,0 +1,60 @@
+body {
+    text-align: center;
+    font-family: "Henny Penny", Arial, Helvetica, sans-serif;
+    text-shadow: 1px 1px 1px greenyellow, 1px 1px 5px black, 1px 1px 10px black;
+    color: white;
+    font-weight: bold;
+    background: url("../../assets/img/content.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    letter-spacing: 3px;
+}
+
+.divsMots {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.imageReponse {
+    display: none;
+    width: 200px;
+    filter: drop-shadow(1px 1px 1px greenyellow) drop-shadow(1px 1px 5px greenyellow);
+}
+
+input {
+    display: none;
+}
+
+label {
+    cursor: pointer;
+}
+
+label:hover {
+    color: red;
+}
+
+#sou:checked ~ img {
+    display: block;
+    margin: 0 auto;
+}
+
+#rire:checked ~ img {
+    display: block;
+    margin: 0 auto;
+}
+
+#divReponses {
+    height: 300px;
+}
+
+#divReponses img {
+    height: 100%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px black, 1px 1px 5px black;
+    margin-right: 7px;
+}
+
+#divReponses img:hover {
+    box-shadow: 1px 1px 5px red, 1px 1px 25px red;
+}

@@ -1,0 +1,14 @@
+body {
+    background: url("../../assets/img/defaite.jpg");
+    background-position: center top;
+    background-size: 34% 1400%;
+    text-align: center;
+    font-family: "Henny Penny", Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    background-color: red;
+    color: white;
+    border: 1px solid white;
+    box-shadow: 1px 1px 1px white, 1px 1px 5px rgb(0, 255, 55);
+}
